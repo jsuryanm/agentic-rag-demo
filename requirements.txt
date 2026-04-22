@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langgraph
+langgraph-prebuilt
+notebook
+ipykernel 
+ipywidgets
+bs4
+tiktoken 
+torch
+sentence-transformers
